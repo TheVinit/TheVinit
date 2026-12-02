@@ -95,7 +95,6 @@ I care about how a product works **end to end**: a fast, responsive React interf
 
 <img src="https://streak-stats.demolab.com/?user=TheVinit&hide_border=true&background=0A2540&stroke=1565C0&ring=1877F2&fire=FF9900&currStreakNum=FFFFFF&sideNum=FFB74D&currStreakLabel=4285F4&sideLabels=E8EAED&dates=9AA0A6&border_radius=14" alt="GitHub streak" />
 
-<a href="https://leetcode.com/u/vinit-7"><img src="https://leetcard.jacoblin.cool/vinit-7?theme=dark&font=Poppins&ext=heatmap" alt="LeetCode stats" /></a>
 
 </div>
 
